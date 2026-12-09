@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Stock Bar — Estação Cupim
 
-# Run and deploy your AI Studio app
+![Stock Bar](docs/imagens/capa.webp)
 
-This contains everything you need to run your app locally.
+Sistema web de controle de estoque para bares e restaurantes: cadastro de bebidas e produtos, quantidades sempre atualizadas e alerta de estoque baixo, para a equipe saber o que tem, o que saiu e o que precisa repor — sem planilha e sem contar garrafa na mão no fim da noite.
 
-View your app in AI Studio: https://ai.studio/apps/81269f10-266c-4032-8148-a8a3ea75f300
+## O que o sistema faz
 
-## Run Locally
+- **Cadastro de produtos e bebidas** — itens do estoque com quantidades e valores.
+- **Entradas e saídas** — registro das movimentações do estoque, com o saldo atualizado na hora.
+- **Alerta de estoque baixo** — destaque visual dos itens que estão acabando, para programar a reposição antes de faltar no bar.
+- **Painel em tempo real** — visão geral do estoque sincronizada na nuvem, acessível de qualquer dispositivo com navegador.
 
-**Prerequisites:**  Node.js
+## Apresentação
 
+**O painel de estoque** — bebidas, quantidades e status em uma tela só:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+![Painel de estoque](docs/imagens/painel.webp)
+
+**Pensado para a operação real** — a contagem e a conferência acontecem no próprio estoque, com o sistema na mão:
+
+![Estoque do bar](docs/imagens/estoque.webp)
+
+## Tecnologias
+
+- **React + Vite + TypeScript** — interface rápida e tipada
+- **Tailwind CSS** — visual limpo e responsivo
+- **Firebase** — dados e sincronização em tempo real
+
+## Como executar
+
+Pré-requisito: **Node.js** instalado.
+
+```bash
+npm install   # instala as dependências
+npm run dev   # inicia o servidor local de desenvolvimento
+```
+
+Configure as variáveis de ambiente a partir do arquivo `.env.example`, criando o seu `.env.local`.
+
+Para gerar a versão de produção:
+
+```bash
+npm run build
+```
